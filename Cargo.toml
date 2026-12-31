@@ -1,0 +1,28 @@
+[package]
+name = "sc2haptics"
+version = "2.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Drop-in mod: stereo grip haptics and gyro aiming for the Steam Controller (2026)."
+
+[lib]
+name = "SC2Haptics"
+crate-type = ["cdylib", "rlib"]
+
+[[example]]
+name = "harness"
+path = "tests-harness/harness.rs"
+
+[dependencies]
+windows-sys = { version = "0.61.2", features = [
+    "Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem", "Win32_System_IO",
+    "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_Threading",
+    "Win32_System_Performance", "Win32_System_SystemInformation", "Win32_System_ProcessStatus",
+    "Win32_System_Diagnostics_Debug", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Kernel",
+    "Win32_Devices_HumanInterfaceDevice", "Win32_UI_WindowsAndMessaging", "Win32_System_SystemServices",
+] }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
