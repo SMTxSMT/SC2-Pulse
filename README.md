@@ -26,14 +26,14 @@ Tequila folder
 
 ## Compatibility
 
-Requires **game build 1.0.2.1**, a Windows x64 port that loads DLLs from `mods` and supplies SDL3, and the **Steam Controller (2026)** on its wireless receiver. Bluetooth and a direct USB cable are unsupported.
+Use a compatible **Windows x64 LARP port** that loads DLLs from `mods` and provides SDL3. Connect the **Steam Controller (2026)** through its wireless receiver. Bluetooth and a direct USB cable are unsupported.
 
 | Port | Evidence for v2.0.0 | Install location |
 | --- | --- | --- |
 | Tequila Native 1.0.1-rc1 | Tested in-game. Both grips confirmed playback and LT gyro movement reached the camera. | `mods` beside `tequila.exe` |
 | LMB 0.9.0 | Tested outside the game with a simulated launcher hook. In-game reports welcome. | `mods` in the LMB folder |
 | Vodka 0.8.1 | Tested outside the game with a simulated launcher hook. In-game reports welcome. | `mods` beside `vodka.exe` |
-| Vodka Continued and other forks | Unverified. Compatibility depends on the loader, SDL3, and the game build. | Check the port’s mod instructions. |
+| Vodka Continued and other forks | Unverified. Compatibility depends on the mod loader and SDL3 support. | Check the port’s mod instructions. |
 
 Use one SC2 haptics implementation at a time. If your port already supports SC2 grips, start with its built-in support. A `standing down` log entry means this mod detected a built-in implementation and stopped. A launcher update can change compatibility.
 
@@ -65,7 +65,7 @@ Open `SC2Haptics.log` beside the DLL after playing. The mod starts a new log eac
 | No gyro | Look for `gyro: on` and `gyro: first turn`. Check LT travel and the wireless receiver. |
 | A line says `NOT attached` or `NOT in` | Include the affected line and your exact port version in a report. |
 
-**Reporting a port:** Use the [report template](REPORTING.md) to open an issue with the port name, version, Native or Classic renderer, game build, and what worked for each grip, LT gyro, and trackpads. Remove device paths, serial numbers, and usernames from log excerpts. Leave game files and saves out of the report.
+**Reporting a port:** Use the [report template](REPORTING.md) to open an issue with the port name, version, Native or Classic renderer, and what worked for each grip, LT gyro, and trackpads. Remove device paths, serial numbers, and usernames from log excerpts. Leave game files and saves out of the report.
 
 ## Build from source
 

@@ -1,5 +1,5 @@
 SC2 PULSE 2.0.0
-Steam Controller (2026) | Windows x64 | Game build 1.0.2.1
+Steam Controller (2026) | Windows x64 | Compatible LARP ports
 
 Hold LT and tilt the controller to aim. Release LT to stop gyro input.
 SC2 Pulse sends the game's DualSense haptics to the corresponding left and
@@ -8,7 +8,7 @@ resistance alone stays silent.
 
 BEFORE INSTALLING
 Use the Steam Controller's wireless receiver. A direct USB cable and Bluetooth
-are unsupported. The port must supply SDL3.dll and load DLLs from mods.
+are unsupported. Use a LARP port that supplies SDL3.dll and loads DLLs from mods.
 Use only one controller haptics mod at a time. If yours already has built-in support,
 try it first. A game update or port update may affect compatibility.
 
@@ -46,7 +46,7 @@ TROUBLESHOOTING
 - Double input or missing controls? Try disabling Steam Input for this game.
   If another SDL pad takes over, press a button on your Steam Controller.
   Controllers read outside SDL may not pause the mod.
-- For a bug report, include the port version, renderer, game build and the
+- For a bug report, include the port version, renderer and the
   relevant log lines. Remove device paths and serial numbers before sharing.
 
 UPDATE OR REMOVE

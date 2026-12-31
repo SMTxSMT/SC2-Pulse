@@ -3,7 +3,6 @@
 Copy the following into a GitHub issue. One report per port and version makes updates easier to track.
 
 - Port, exact version, and renderer (Native or Classic):
-- Game build:
 - Controller and connection type:
 - Mod version and any changes to the INI:
 - Other controller mods or built-in SC2 support:
