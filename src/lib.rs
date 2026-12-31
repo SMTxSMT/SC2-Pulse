@@ -1,5 +1,5 @@
-//! SC2 Haptics: a drop-in mod (`mods\SC2Haptics.dll`) that plays the game's
-//! stereo pad haptics on the Steam Controller (2026) and adds hold-LT gyro aim.
+//! SC2 Pulse: a drop-in mod (`mods\SC2Haptics.dll`) that plays the game's
+//! DualSense haptics on the Steam Controller (2026) and adds hold-LT gyro aim.
 //!
 //! It changes no file. In memory it adds itself in front of whatever the
 //! launcher already put at a few places in the game (`title`, `patch`), and

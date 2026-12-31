@@ -1,4 +1,4 @@
-SC2 Haptics is GPL-3.0-or-later (LICENSE.txt). It contains:
+SC2 Pulse is GPL-3.0-or-later (LICENSE.txt). It contains:
 
 - Offsets, byte patterns, structure layouts and logic for haptics, PS5 feel, trigger effects and
   camera input from the LarpCity family of projects, all GPL-3.0-or-later:

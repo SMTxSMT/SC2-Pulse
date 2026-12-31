@@ -3,7 +3,7 @@ name = "sc2haptics"
 version = "2.0.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Drop-in mod: stereo grip haptics and gyro aiming for the Steam Controller (2026)."
+description = "Drop-in mod: DualSense haptics and gyro aiming for the Steam Controller (2026)."
 
 [lib]
 name = "SC2Haptics"

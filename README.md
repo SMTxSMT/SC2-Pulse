@@ -1,12 +1,14 @@
-# SC2 Haptics
+# SC2 Pulse
 
-**Stereo grip haptics and LT gyro aiming for the 2026 Steam Controller on Windows.** Tested in Tequila Native. Designed for compatible LARP ports.
+**DualSense haptics and LT gyro aiming for the 2026 Steam Controller on Windows.** Tested in Tequila Native. Designed for compatible LARP ports.
 
-Hold **LT** and tilt the controller to fine-tune your aim. Release LT to stop gyro input. The game’s left and right haptic channels feed the corresponding grips. When the game sends a trigger vibration, the matching trackpad can play it. Trigger resistance alone stays silent.
+SC2 Pulse sends the game’s **DualSense haptics** to the Steam Controller’s grips. Each grip plays its own channel. You can switch off ordinary rumble in the INI to feel the DualSense effects on their own.
+
+Hold **LT** and tilt the controller to fine-tune your aim. Release LT to stop gyro input. Trigger vibration plays on the matching trackpad. Trigger resistance alone stays silent.
 
 ## Install
 
-1. Open [Releases](../../releases) and download **SC2Haptics-2.0.0.zip** from the release assets.
+1. Download **[SC2-Pulse-2.0.0.zip](https://github.com/SMTxSMT/SC2-Pulse/releases/download/v2.0.0/SC2-Pulse-2.0.0.zip)** from [Releases](https://github.com/SMTxSMT/SC2-Pulse/releases/latest).
 2. Close the game and launcher. Extract the ZIP to a temporary folder.
 3. Copy **SC2Haptics.dll** and **SC2Haptics.ini** from the extracted `mods` folder into your port’s `mods` folder. Create it if needed. On Tequila, put it beside `tequila.exe` in the main folder.
 4. Connect the Steam Controller through its wireless receiver, launch normally, and press a button on the controller. For a first test, hold LT on foot and tilt with the right stick untouched. Drive or fire to check the grips.
@@ -53,13 +55,13 @@ The mod controls grip strength independently of the launcher’s rumble slider. 
 
 ## Troubleshooting
 
-Open `SC2Haptics.log` beside the DLL after playing. The mod starts a new log each launch.
+Open `SC2Haptics.log` beside the DLL after playing. The mod starts a new log each launch. Version 2.0.0 calls the DualSense signal `stereo haptics` in the log.
 
 | Symptom | What to check |
 | --- | --- |
 | No log | Check the folder above, make sure the launcher loaded the mod, and check that the folder is writable. |
 | Input repeats or stops | If Steam is running, disable Steam Input for this game and try again. |
-| No grip feedback | Look for `sdl: attached`, `title: in: stereo haptics`, then `stream confirmed by both grips` after a vibration event. |
+| No DualSense haptics | Look for `sdl: attached`, `title: in:`, then `stream confirmed by both grips` after a vibration event. |
 | No gyro | Look for `gyro: on` and `gyro: first turn`. Check LT travel and the wireless receiver. |
 | A line says `NOT attached` or `NOT in` | Include the affected line and your exact port version in a report. |
 
@@ -78,6 +80,6 @@ The DLL is in `target/release/SC2Haptics.dll`. The release includes a source sna
 
 ## Credits and license
 
-Published by **SMT**. Based on work from the LARP community, including LMB, Vodka, Darner, and Tequila. Thanks to the maintainers and controller protocol researchers credited in [THIRD-PARTY.txt](package/THIRD-PARTY.txt).
+Published by [SMT](https://github.com/SMTxSMT). Based on work from the LARP community, including LMB, Vodka, Darner, and Tequila. Thanks to the maintainers and controller protocol researchers credited in [THIRD-PARTY.txt](package/THIRD-PARTY.txt).
 
 [GPL-3.0-or-later](LICENSE.txt). This is an independent community mod. It runs in memory and writes a local diagnostic log. No game files or SDL runtime are bundled. Unaffiliated with Valve, the game’s creators, or the port maintainers.

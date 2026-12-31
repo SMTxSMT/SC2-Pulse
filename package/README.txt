@@ -1,14 +1,15 @@
-SC2 HAPTICS 2.0.0
+SC2 PULSE 2.0.0
 Steam Controller (2026) | Windows x64 | Game build 1.0.2.1
 
 Hold LT and tilt the controller to aim. Release LT to stop gyro input.
-The left and right grips play the game's stereo haptics. Trigger vibration
-plays on the corresponding trackpad. Trigger resistance alone stays silent.
+SC2 Pulse sends the game's DualSense haptics to the corresponding left and
+right grips. Trigger vibration plays on the matching trackpad. Trigger
+resistance alone stays silent.
 
 BEFORE INSTALLING
 Use the Steam Controller's wireless receiver. A direct USB cable and Bluetooth
 are unsupported. The port must supply SDL3.dll and load DLLs from mods.
-Use only one SC2 haptics implementation. If yours already has built-in support,
+Use only one controller haptics mod at a time. If yours already has built-in support,
 try it first. A game update or port update may affect compatibility.
 
 INSTALL
@@ -36,7 +37,7 @@ is explicitly disabled, the mod respects that choice.
 
 TROUBLESHOOTING
 - No feedback? Look for SC2Haptics.log beside the DLL. The log starts over
-  on each launch. Check for "sdl: attached", "title: in: stereo haptics",
+  on each launch. Check for "sdl: attached", "title: in:",
   and "stream confirmed by both grips" after an effect.
 - No aiming? Check for "gyro: on" and "gyro: first turn". The default LT
   threshold is 20%. Aim with the game window in focus.

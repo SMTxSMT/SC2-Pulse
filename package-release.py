@@ -9,7 +9,7 @@ manifest = (root / "Cargo.toml").read_text(encoding="utf-8")
 version = re.search(r'^version\s*=\s*"([^"]+)"', manifest, re.M).group(1)
 if not re.fullmatch(r"\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?", version):
     raise SystemExit("Invalid release version")
-name = "SC2Haptics-" + version
+name = "SC2-Pulse-" + version
 output = root / "dist"
 output.mkdir(exist_ok=True)
 archive = output / (name + ".zip")
